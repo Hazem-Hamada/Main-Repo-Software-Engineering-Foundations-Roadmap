@@ -13,7 +13,7 @@ This course focuses on understanding how data is structured in memory and how th
 * 📄 **[STL Containers Practice](./STL_Practice.cpp):** Hands-on examples using `std::stack`, `std::queue`, `std::vector`, and `std::map`.
 
 ### 🌐 Social & Technical Write-Ups
-* 🎓 **[LinkedIn: Course 12 Completion & Key Takeaways](ضع_رابط_منشور_كورس_12_هنا_بعد_الرفع):** *[رابط مؤقت: ضع رابط منشور كورس 12 هنا بعد الرفع]* Summary of Big O analysis, memory trade-offs, and linked list mechanics.
+* 🎓 **[LinkedIn: Course 12 Completion & Key Takeaways](https://www.linkedin.com/feed/update/urn:li:activity:7537844828827660288/):** Summary of Big O analysis, memory trade-offs, and linked list mechanics.
 
 ---
 
